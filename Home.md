@@ -1,6 +1,7 @@
 # Welcome to the OpenSanitizer wiki!
 ![](http://blog.fusedbone.com/wp-content/uploads/2020/03/OS-LOGO-copy2.png)
 
+**Navigate with the menu on the right --->**
 ***
 # Why is a UV Sanitizer needed?
 UV light has long been used as an effective disinfectant. With the current COVID-19 pandemic situation, there is an overwhelming need for disinfecting solutions that can help hospitals fight the battle. As a result of the pandemic, supply chains are not working properly and healthcare centres around the world are facing a shortage of respirators, masks, and other instruments. A UV sanitizer, built to be used in a hospital situation, can help the staff to disinfect and use/reuse a wide range of their tools in the shortest time possible. 
