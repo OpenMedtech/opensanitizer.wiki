@@ -8,9 +8,9 @@ UV light has long been used as an effective disinfectant. With the current COVID
 ***
 # How does it work? 
 Germicidal UV has been used in healthcare, food processing, and biotech for over 30 years.UV light is categorized according to wavelength:
-• UV-A: 400-320nm (nanometers)
-• UV-B: 320-280nm
-• UV-C: 280-100nm
+* UV-A: 400-320nm (nanometers)
+* UV-B: 320-280nm
+* UV-C: 280-100nm
 UV-C light, which is normally blocked by the ozone layer, can be used to deactivate bacteria, viruses & spores. 
 
 ***
