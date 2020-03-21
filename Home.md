@@ -20,7 +20,23 @@ UV-C light disrupts the DNA of pathogens, destroying their ability to function a
 
 ***
 # Useful Facts about UV Light 
-* UV light won’t harm touchscreens, cameras, or IR sensors. Itcan accelerate natural aging of white plastics (similar to being left out in the sun). You should confirm with each manufacturer that they’ve conducted accelerated materials testing.
+* UV light won’t harm touchscreens, cameras, or IR sensors. It can accelerate the natural ageing of white plastics (similar to being left out in the sun). You should confirm with each manufacturer that they’ve conducted accelerated materials testing.
 * UV is optimal for hard, non-porous surfaces. It is unlikely to be 100% effective on fabrics.
 * Bioburden (ie. skin cells, fingerprint oils and other substances) can shield pathogens from UV light. It’s important to ensure that efficacy testing includes bioburden. Otherwise, disinfection may only be achieved if devices are wiped down prior to every use cycle which can negate some benefits of using UV light.
 * In the event that a device is heavily soiled (aka blood spatters or accumulated proteins) facilities should provide a way for staff to wipe down the device prior to UV disinfection that doesn’t rely on harsh chemicals (ex. a damp microfiber cloth).
+
+***
+# What is OpenSanitizer project?
+We started the project to enable everyone with access to equipment or a fablab to build an effective UV Sanitizer with the lowest amount of resources.
+OpenSanitizer:
+* Can be built using a laser cutter and any 6mm thick material (acrylic glass, wood, ...) in less 1 hour. 
+* Uses standard parts than can be purchased anywhere in the world via Amazon or other e-commerce shops. 
+* Uses two 8 watt UV-C lamps to ensure fast and effective sanitization. (Can be replaced by UV-C LEDs)
+* Is designed on Solidworks, so everyone with access to this software can customise the design to make it suit their needs. 
+
+***
+# OpenSanitizer Data Sheet: 
+1. Size: 36 X 28 X 30 CM
+2. Power: 16 Watts
+3. UV Intensity: 12,800 μW/cm² (considering 80% of lamp rated power)
+(Note: To kill 90% of bacteria and viruses you need 277 μW/cm² intensity for 30 seconds)
