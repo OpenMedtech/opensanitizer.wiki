@@ -8,9 +8,9 @@
 ***
 
 # General Information and Spec
-**Size:** 36 x 28 x 30 cm
-**Consumption:** 16 W
-**UV Intensity:** 12,800 μW/cm² (considering 80% of lamp rated power)
+* **Size:** 36 x 28 x 30 cm
+* **Consumption:** 16 W
+* **UV Intensity:** 12,800 μW/cm² (considering 80% of lamp rated power)
 (Note: To kill 90% of bacteria and viruses you need 277 μW/cm² intensity for 30 seconds)
 
 ***
