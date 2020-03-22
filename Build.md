@@ -23,8 +23,8 @@ All the electronic parts are standard and the complexity is very low. We hope yo
 ***
 
 # Bill Of Material
-
-
+You can find the BOM in this address, it is being updated. For the newest one always check the repository:
+https://github.com/OpenMedtech/opensanitizer/tree/master/Bill%20of%20Material
 
 ***
 # Links to buy parts
