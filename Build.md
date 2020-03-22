@@ -44,6 +44,9 @@ _This list is not absolute meaning you do not HAVE TO buy the same things. Pleas
 * https://www.amazon.de/dp/B01N6MV8DR/ref=cm_sw_r_wa_apa_i_Gr1DEb9H4BJFM
 6. Plastic Handle Standard size 210 mm (you can also 3D print this part, you can find the STL files uploaded in the repository):
 * https://www.amazon.de/dp/B017LXOBEY/ref=cm_sw_r_wa_apa_i_Vs1DEbHX5PEH9
+7. Mirror Sticker (you need around 3 m2)
+* https://www.amazon.de/dp/B005IF8D4M/ref=sr_1_28?__mk_nl_NL=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=HYXZ506BUGG9&dchild=1&keywords=spiegel+aufkleber+selbstklebend&qid=1584879131&sprefix=self+adhesive+mirror%2Caps%2C149&sr=8-28
+
 ***
 # Build Steps and Instructions
 # 1. Wiring
