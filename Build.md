@@ -33,10 +33,10 @@ All the electronic parts are standard and the complexity is very low. We hope yo
 
 ***
 # Build Steps and Instructions
-# Wiring
+# 1. Wiring
 If you buy the preffered options, you will have a very easy wiring setup. You can see the picture below:
 ![](http://blog.fusedbone.com/wp-content/uploads/2020/03/Wiring-Diagrams-for-OpenSanitizer.jpg)
-
+For more details please download this file: https://drive.google.com/open?id=13SzcFkuDsNlK-O72cr-q92Enu5_Ar7tW
 
 ***
 # Notes
