@@ -20,6 +20,13 @@ UV-C light, which is normally blocked by the ozone layer, can be used to deactiv
 UV-C light disrupts the DNA of pathogens, destroying their ability to function and to replicate. It does not physically remove the cells. This technology works by line of sight, so the light must reach a surface in order for bacteria or spores to be de-activated.
 
 ***
+# UV-C against COVID-19 or the Novel Corona Virus
+* https://www.nytimes.com/2020/03/20/health/coronavirus-masks-reuse.html
+* https://www.ajicjournal.org/article/S0196-6553(18)30140-8/fulltext
+* https://www.siliconrepublic.com/start-ups/akara-robotics-hse-uv-sterilisation-coronavirus
+
+***
+
 # Useful Facts about UV Light 
 * UV light won’t harm touchscreens, cameras, or IR sensors. It can accelerate the natural ageing of white plastics (similar to being left out in the sun). You should confirm with each manufacturer that they’ve conducted accelerated materials testing.
 * UV is optimal for hard, non-porous surfaces. It is unlikely to be 100% effective on fabrics.
