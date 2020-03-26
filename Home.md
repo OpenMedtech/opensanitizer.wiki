@@ -53,4 +53,4 @@ OpenSanitizer:
 1. Size: 36 X 28 X 30 CM
 2. Power: 16 Watts
 3. UV Intensity: 840 μW/cm² (considering 80% of lamp rated power)
-(Note: You need around 1.8 J/cm² energy intensity to kill the toughest viruses. With the current spec of the OpenSanitizer you need around 45 Mins for each cycle to fully sanitize a contaminated N95 respirator.)
+* (Note: You need around 1.8 J/cm² energy intensity to kill the toughest viruses. With the current spec of the OpenSanitizer you need around 45 Mins for each cycle to fully sanitize a contaminated N95 respirator.)
