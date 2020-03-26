@@ -30,6 +30,7 @@ UV-C light disrupts the DNA of pathogens, destroying their ability to function a
 * https://www.nytimes.com/2020/03/20/health/coronavirus-masks-reuse.html
 * https://www.ajicjournal.org/article/S0196-6553(18)30140-8/fulltext
 * https://www.siliconrepublic.com/start-ups/akara-robotics-hse-uv-sterilisation-coronavirus
+* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4699414/
 
 ***
 
