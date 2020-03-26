@@ -3,6 +3,12 @@
 
 **Navigate with the menu on the right --->**
 ***
+# Important Updates
+3/26/2020-After the tests we have performed, we felt it's more efficient to remove the middle glass as it reduces the UV intensity drastically. We have added holder rods instead, which will enable you to hang your masks or even a tray easily and remove them if you want. More flexibility, less resource, and much less expensive!
+Thus we ask you to please use files for V1.2 
+
+***
+
 # Why is a UV Sanitizer needed?
 UV light has long been used as an effective disinfectant. With the current COVID-19 pandemic situation, there is an overwhelming need for disinfecting solutions that can help hospitals fight the battle. As a result of the pandemic, supply chains are not working properly and healthcare centres around the world are facing a shortage of respirators, masks, and other instruments. A UV sanitizer, built to be used in a hospital situation, can help the staff to disinfect and use/reuse a wide range of their tools in the shortest time possible. 
 
